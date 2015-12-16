@@ -14,8 +14,8 @@
 8. waiterAdd 增加服务员
 
 ##客人API
-1. OrderMeal 点菜(桌号，菜品id) ＊广播给店长和厨师
-2. QueryLog 查询点菜记录(桌号)
+1. orderMeal 点菜(桌号，菜品id) ＊广播给店长和厨师
+2. queryLog 查询点菜记录(桌号)
 
 ##厨师API
 1. mealReady 菜好了(菜品ID) ＊广播给店长和服务员
