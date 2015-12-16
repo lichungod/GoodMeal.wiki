@@ -1,4 +1,7 @@
 #欢迎来到霸王餐项目 （welcome to project GoodMeal）
+##Server API
+1. 视频直播channel
+2. 聊天直播channel
 ##店长API：
 1. createShop 创建店面(名称，简介)
 2. createMeal 创建菜品(菜名，简介，价格，图片)
